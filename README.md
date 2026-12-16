@@ -97,3 +97,7 @@ Esta versão inclui título de janela, botão Encerrar, tratamento do fechamento
 ### Licença
 
 O README original declara licença MIT, mas o clone usado nesta preparação não contém um arquivo `LICENSE`. Esta pasta não inventa termos nem titulares de direitos; confirme o texto da licença com o projeto de origem antes de redistribuir sob uma licença específica.
+
+## Diagnosticar a instalação
+
+Para verificar dependências no mesmo Python do iniciador, rode `.\.venv\Scripts\python.exe -m pip check` e execute `main.py` pelo terminal, conforme a seção de instalação. Se a janela fechar, o terminal mantém a mensagem de erro para diagnóstico. Não inclua imagens da webcam ao enviar o relato.
